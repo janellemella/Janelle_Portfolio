@@ -1,7 +1,4 @@
 
-/* =====================================
-   JANELLE MELLA — EDITORIAL MINIMAL
-   ===================================== */
 
 /* COLOR PALETTE */
 :root {
@@ -94,11 +91,11 @@ img {
 .about-hero {
   max-width: 1450px;
   margin: 0 auto;
-  padding: 75px 8% 70px;
+  padding: 60px 8% 60px;
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  grid-template-columns: minmax(0, 320px) 1fr;
   align-items: center;
-  gap: 7%;
+  gap: 6%;
 }
 
 .hero-photo {
@@ -108,9 +105,8 @@ img {
 .hero-photo img {
   display: block;
   width: 100%;
+  max-width: 320px;
   height: auto;
-  max-height: 510px;
-  object-fit: cover;
 }
 
 .hero-photo figcaption {
